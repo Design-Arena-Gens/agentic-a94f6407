@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emagreça Comendo - Oferta Especial R$ 39</title>
+
+    <!-- Facebook Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"
+    /></noscript>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- Hotjar Tracking Code -->
+    <script>
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:YOUR_HOTJAR_ID,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes countdown {
+            from { opacity: 1; }
+            to { opacity: 0.7; }
+        }
+
+        .urgency-bar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: linear-gradient(135deg, #FF3333 0%, #FF6B6B 100%);
+            color: white;
+            padding: 15px;
+            z-index: 9999;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            animation: countdown 1s infinite alternate;
+        }
+
+        .urgency-bar .timer {
+            font-size: 1.2em;
+            margin-top: 5px;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            margin-top: 100px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .hero h1 {
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .price-box {
+            background: linear-gradient(135deg, #FFF3CD 0%, #FFE4A3 100%);
+            border: 3px dashed #FFD93D;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .new-price {
+            color: #00C851;
+            font-size: 4em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+
+        .discount-badge {
+            background: #FF3333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #00C851 0%, #00A843 100%);
+            color: white;
+            padding: 25px 50px;
+            font-size: 1.5em;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            animation: pulse 2s infinite;
+            box-shadow: 0 8px 20px rgba(0,200,81,0.4);
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 0;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(0,200,81,0.5);
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .benefit-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .testimonials {
+            background: white;
+            padding: 50px 20px;
+            border-radius: 15px;
+            margin: 50px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #667eea;
+        }
+
+        .testimonial {
+            background: #f9f9f9;
+            padding: 30px;
+            margin: 20px 0;
+            border-left: 5px solid #00C851;
+            border-radius: 10px;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #667eea;
+            margin-top: 15px;
+        }
+
+        .guarantee {
+            background: linear-gradient(135deg, #00C851 0%, #00A843 100%);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 15px;
+            margin: 50px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .guarantee h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .guarantee-badge {
+            font-size: 5em;
+            margin: 20px 0;
+        }
+
+        .bonus-section {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            color: white;
+            padding: 50px 20px;
+            border-radius: 15px;
+            margin: 50px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .bonus-section h2 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+        }
+
+        .bonus-item {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .bonus-item h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .faq {
+            margin: 50px 0;
+        }
+
+        .faq h2 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #667eea;
+        }
+
+        .faq-item {
+            background: white;
+            padding: 25px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .faq-answer {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: linear-gradient(135deg, #00C851 0%, #00A843 100%);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.2);
+            z-index: 9998;
+            display: none;
+        }
+
+        .sticky-cta.visible {
+            display: block;
+        }
+
+        .sticky-cta button {
+            background: white;
+            color: #00C851;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .social-proof {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #f0f0f0;
+            border-radius: 10px;
+        }
+
+        .social-proof-count {
+            font-size: 2em;
+            color: #00C851;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #333;
+            color: white;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+
+            .new-price {
+                font-size: 2.5em;
+            }
+
+            .cta-button {
+                font-size: 1.2em;
+                padding: 20px 35px;
+            }
+
+            .container {
+                margin-top: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Barra de Urgência -->
+    <div class="urgency-bar">
+        ⚠️ OFERTA EXPIRA EM: <span class="timer" id="countdown">14:59</span> ⚠️
+        <br>Apenas <span id="spots">7 vagas</span> restantes!
+    </div>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>🎯 Emagreça Comendo Tudo o Que Você Ama!</h1>
+            <p>Descubra o método revolucionário que já transformou a vida de mais de 50.000 pessoas sem dietas restritivas ou exercícios exaustivos</p>
+            <a href="#oferta" class="cta-button">QUERO EMAGRECER AGORA</a>
+        </div>
+
+        <!-- Social Proof -->
+        <div class="social-proof">
+            <div class="social-proof-count" id="buyers">2.847</div>
+            pessoas compraram nas últimas 24 horas
+        </div>
+
+        <!-- Benefícios -->
+        <div class="benefits">
+            <div class="benefit-card">
+                <div class="benefit-icon">🍕</div>
+                <h3>Coma Suas Comidas Favoritas</h3>
+                <p>Não precisa cortar pizza, chocolate ou pão. Aprenda a incluir tudo na sua alimentação de forma inteligente.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">⚡</div>
+                <h3>Resultados em 21 Dias</h3>
+                <p>Veja mudanças reais no seu corpo em apenas 3 semanas seguindo o método passo a passo.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">📱</div>
+                <h3>Acesso Imediato</h3>
+                <p>Comece agora mesmo! Acesso instantâneo pelo celular, tablet ou computador.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">👥</div>
+                <h3>Comunidade Exclusiva</h3>
+                <p>Entre para um grupo de apoio com milhares de pessoas na mesma jornada que você.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🎓</div>
+                <h3>Método Científico</h3>
+                <p>Baseado em estudos comprovados de nutrição e metabolismo, sem promessas mágicas.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">💪</div>
+                <h3>Sem Academia</h3>
+                <p>Exercícios opcionais de 15 minutos que você pode fazer em casa, se quiser acelerar.</p>
+            </div>
+        </div>
+
+        <!-- Oferta Principal -->
+        <div class="price-box" id="oferta">
+            <div class="discount-badge">🔥 92% DE DESCONTO</div>
+            <h2>OFERTA ESPECIAL HOJE</h2>
+            <div class="old-price">De R$ 497,00</div>
+            <div class="new-price">R$ 39,90</div>
+            <p style="font-size: 1.2em; margin: 20px 0;">ou 12x de R$ 3,99 sem juros</p>
+            <a href="https://pay.hotmart.com/XXXXXXXX?off=xxxxxxxx" class="cta-button" onclick="fbq('track', 'InitiateCheckout');">
+                GARANTIR MINHA VAGA AGORA
+            </a>
+            <p style="margin-top: 20px; color: #666;">✅ Acesso Imediato | ✅ Garantia de 30 Dias | ✅ Suporte Incluso</p>
+        </div>
+
+        <!-- Bônus -->
+        <div class="bonus-section">
+            <h2>🎁 BÔNUS EXCLUSIVOS</h2>
+
+            <div class="bonus-item">
+                <h3>BÔNUS #1: Lista de Compras Inteligente (R$ 97)</h3>
+                <p>Saiba exatamente o que comprar no supermercado para economizar e emagrecer ao mesmo tempo.</p>
+            </div>
+
+            <div class="bonus-item">
+                <h3>BÔNUS #2: 50 Receitas Fitness Deliciosas (R$ 127)</h3>
+                <p>Receitas práticas e gostosas que você pode fazer em menos de 20 minutos.</p>
+            </div>
+
+            <div class="bonus-item">
+                <h3>BÔNUS #3: Guia de Jejum Intermitente (R$ 77)</h3>
+                <p>Aprenda a técnica que acelera o metabolismo sem passar fome.</p>
+            </div>
+
+            <div class="bonus-item">
+                <h3>BÔNUS #4: App de Controle de Peso (R$ 147)</h3>
+                <p>Aplicativo exclusivo para acompanhar sua evolução dia a dia.</p>
+            </div>
+
+            <p style="text-align: center; font-size: 1.3em; margin-top: 30px;">
+                <strong>VALOR TOTAL DOS BÔNUS: R$ 448,00</strong><br>
+                GRÁTIS para quem garantir hoje!
+            </p>
+        </div>
+
+        <!-- Depoimentos -->
+        <div class="testimonials">
+            <h2>❤️ O Que Nossos Alunos Dizem</h2>
+
+            <div class="testimonial">
+                <p>"Perdi 12kg em 2 meses comendo pizza todo sábado! Não acreditei quando vi que era possível. Minha autoestima voltou e me sinto incrível!"</p>
+                <div class="testimonial-author">⭐⭐⭐⭐⭐ Maria Silva, 34 anos - São Paulo/SP</div>
+            </div>
+
+            <div class="testimonial">
+                <p>"Tentei todas as dietas da moda e nada funcionava. Com esse método emagreci 18kg em 4 meses sem passar fome. Minha pressão normalizou!"</p>
+                <div class="testimonial-author">⭐⭐⭐⭐⭐ João Santos, 42 anos - Rio de Janeiro/RJ</div>
+            </div>
+
+            <div class="testimonial">
+                <p>"O melhor investimento que já fiz! Eliminei 9kg, aprendi a comer de forma inteligente e ainda economizei no mercado. Recomendo demais!"</p>
+                <div class="testimonial-author">⭐⭐⭐⭐⭐ Ana Costa, 28 anos - Belo Horizonte/MG</div>
+            </div>
+
+            <div class="testimonial">
+                <p>"Sou mãe de 3 filhos e não tinha tempo pra nada. As receitas rápidas me salvaram! Já eliminei 15kg e continuo firme no processo."</p>
+                <div class="testimonial-author">⭐⭐⭐⭐⭐ Carla Oliveira, 36 anos - Curitiba/PR</div>
+            </div>
+        </div>
+
+        <!-- Garantia -->
+        <div class="guarantee">
+            <div class="guarantee-badge">🛡️</div>
+            <h2>Garantia Incondicional de 30 Dias</h2>
+            <p style="font-size: 1.3em; max-width: 800px; margin: 20px auto;">
+                Se você não ficar 100% satisfeito com o método, devolvemos todo seu dinheiro.
+                Sem perguntas, sem burocracia. Você não corre nenhum risco!
+            </p>
+            <p style="font-size: 1.1em; margin-top: 20px;">
+                É simples: funciona para você ou seu dinheiro de volta.
+            </p>
+        </div>
+
+        <!-- CTA Final -->
+        <div class="price-box">
+            <h2>ÚLTIMA CHANCE DE GARANTIR O DESCONTO</h2>
+            <div class="new-price">R$ 39,90</div>
+            <p style="font-size: 1.1em; color: #666; margin: 20px 0;">
+                Mais de 50.000 alunos já transformaram suas vidas.<br>
+                <strong>Chegou a sua vez!</strong>
+            </p>
+            <a href="https://pay.hotmart.com/XXXXXXXX?off=xxxxxxxx" class="cta-button" onclick="fbq('track', 'InitiateCheckout');">
+                SIM, EU QUERO EMAGRECER!
+            </a>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq">
+            <h2>❓ Perguntas Frequentes</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Como funciona o acesso ao conteúdo?</div>
+                <div class="faq-answer">O acesso é 100% online e imediato. Assim que o pagamento for confirmado, você recebe por email o login e senha para acessar a área de membros de qualquer dispositivo.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Por quanto tempo terei acesso?</div>
+                <div class="faq-answer">O acesso é vitalício! Você pode assistir quantas vezes quiser, no seu ritmo, sem preocupação com prazo de validade.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Funciona para homens e mulheres?</div>
+                <div class="faq-answer">Sim! O método foi desenvolvido para funcionar tanto para homens quanto para mulheres de qualquer idade.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Preciso comprar suplementos caros?</div>
+                <div class="faq-answer">Não! Você não precisa de nenhum suplemento ou produto especial. Tudo é feito com alimentos normais que você encontra em qualquer mercado.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">E se eu não gostar do método?</div>
+                <div class="faq-answer">Simples: você tem 30 dias de garantia total. Se não gostar por qualquer motivo, devolvemos 100% do seu dinheiro sem perguntas.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Quanto tempo leva para ver resultados?</div>
+                <div class="faq-answer">A maioria dos nossos alunos relata mudanças visíveis nas primeiras 2-3 semanas. Os resultados variam de pessoa para pessoa, mas o método é comprovadamente eficaz.</div>
+            </div>
+        </div>
+
+        <!-- Urgência Final -->
+        <div class="social-proof" style="background: linear-gradient(135deg, #FF3333 0%, #FF6B6B 100%); color: white;">
+            <h3 style="font-size: 1.5em; margin-bottom: 15px;">⚠️ ATENÇÃO: Esta oferta pode sair do ar a qualquer momento!</h3>
+            <p style="font-size: 1.1em;">O preço normal de R$ 497 volta em breve. Garanta agora por apenas R$ 39,90!</p>
+        </div>
+    </div>
+
+    <!-- CTA Sticky -->
+    <div class="sticky-cta" id="stickyCTA">
+        <button onclick="window.location.href='https://pay.hotmart.com/XXXXXXXX?off=xxxxxxxx'; fbq('track', 'InitiateCheckout');">
+            GARANTIR POR R$ 39,90 →
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Emagreça Comendo</strong> - Todos os direitos reservados © 2026</p>
+        <p style="margin-top: 15px; font-size: 0.9em;">
+            <a href="#" style="color: #ccc; margin: 0 10px;">Política de Privacidade</a> |
+            <a href="#" style="color: #ccc; margin: 0 10px;">Termos de Uso</a> |
+            <a href="#" style="color: #ccc; margin: 0 10px;">Contato</a>
+        </p>
+        <p style="margin-top: 20px; font-size: 0.85em; color: #999;">
+            Este produto não substitui orientação médica profissional. Consulte sempre um nutricionista.<br>
+            Os resultados podem variar de pessoa para pessoa.
+        </p>
+    </footer>
+
+    <script>
+        // Countdown Timer
+        let timeLeft = 899; // 14:59 em segundos
+        const countdownEl = document.getElementById('countdown');
+
+        function updateCountdown() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            countdownEl.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+
+            if (timeLeft > 0) {
+                timeLeft--;
+            } else {
+                timeLeft = 899; // Reset
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+
+        // Contador de Vagas
+        let spots = 7;
+        const spotsEl = document.getElementById('spots');
+
+        setInterval(() => {
+            if (spots > 3 && Math.random() > 0.7) {
+                spots--;
+                spotsEl.textContent = spots;
+            }
+        }, 15000);
+
+        // Contador de Compradores
+        let buyers = 2847;
+        const buyersEl = document.getElementById('buyers');
+
+        setInterval(() => {
+            if (Math.random() > 0.6) {
+                buyers++;
+                buyersEl.textContent = buyers.toLocaleString('pt-BR');
+            }
+        }, 20000);
+
+        // Sticky CTA
+        const stickyCTA = document.getElementById('stickyCTA');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 800) {
+                stickyCTA.classList.add('visible');
+            } else {
+                stickyCTA.classList.remove('visible');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const answer = item.querySelector('.faq-answer');
+                const allAnswers = document.querySelectorAll('.faq-answer');
+
+                allAnswers.forEach(a => {
+                    if (a !== answer) {
+                        a.style.display = 'none';
+                    }
+                });
+
+                if (answer.style.display === 'none' || answer.style.display === '') {
+                    answer.style.display = 'block';
+                } else {
+                    answer.style.display = 'none';
+                }
+            });
+        });
+
+        // Inicialmente esconder respostas
+        document.querySelectorAll('.faq-answer').forEach(answer => {
+            answer.style.display = 'none';
+        });
+
+        // Exit Intent Popup (simplificado)
+        let exitIntentShown = false;
+
+        document.addEventListener('mouseout', (e) => {
+            if (!exitIntentShown && e.clientY < 10) {
+                exitIntentShown = true;
+                if (confirm('ESPERE! Que tal um desconto adicional de 10%? Use o cupom: FICA10')) {
+                    // Redirecionar para checkout com cupom
+                }
+            }
+        });
+
+        // Track scroll depth
+        let scrollDepth = 0;
+        window.addEventListener('scroll', () => {
+            const newDepth = Math.round((window.scrollY + window.innerHeight) / document.body.scrollHeight * 100);
+
+            if (newDepth > scrollDepth && newDepth % 25 === 0) {
+                scrollDepth = newDepth;
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'scroll_depth', {
+                        'percent': scrollDepth
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>
